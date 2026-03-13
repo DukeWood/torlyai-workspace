@@ -1,0 +1,8 @@
+# Obsidian vault config
+.obsidian/
+
+# Sensitive data
+internal/
+
+# OS files
+.DS_Store
